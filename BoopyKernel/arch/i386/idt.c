@@ -1,4 +1,4 @@
-#include <kernel/idt.h>
+#include "../i386/include/kernel/idt.h"
 #include <stdint.h>
 
 static struct idt_entry idt[256];

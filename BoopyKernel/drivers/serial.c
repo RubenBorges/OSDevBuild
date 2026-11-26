@@ -1,6 +1,6 @@
 #include <stdint.h>
-#include <kernel/io.h>
-#include <kernel/serial.h>
+#include "../include/kernel/io.h"
+#include "../include/kernel/serial.h"
 
 #define COM1 0x3F8
 

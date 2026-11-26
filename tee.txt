@@ -1,0 +1,60 @@
+.
+├── BoopyKernel
+│   ├── arch
+│   │   ├── i386
+│   │   │   ├── boot
+│   │   │   │   └── grub.cfg
+│   │   │   ├── boot.s
+│   │   │   ├── gdt.c
+│   │   │   ├── gdt_flush.s
+│   │   │   ├── idt.c
+│   │   │   ├── idt_flush.s
+│   │   │   ├── include
+│   │   │   │   └── kernel
+│   │   │   │       ├── gdt.h
+│   │   │   │       └── idt.h
+│   │   │   └── linker.ld
+│   │   └── x86_64
+│   │       ├── boot
+│   │       │   └── grub.cfg
+│   │       ├── boot.s
+│   │       ├── gdt.c
+│   │       ├── gdt_flush.s
+│   │       ├── idt.c
+│   │       ├── idt_flush.s
+│   │       ├── include
+│   │       │   └── kernel
+│   │       │       ├── gdt.h
+│   │       │       └── idt.h
+│   │       └── linker.ld
+│   ├── drivers
+│   │   ├── keyboard.c
+│   │   ├── pic.c
+│   │   ├── pit.c
+│   │   ├── serial.c
+│   │   └── vga.c
+│   ├── include
+│   │   └── kernel
+│   │       ├── format.h
+│   │       ├── io.h
+│   │       ├── printf.h
+│   │       ├── serial.h
+│   │       └── vga.h
+│   ├── kernel
+│   │   ├── kernel.c
+│   │   └── printf.c
+│   ├── lib
+│   │   ├── format.c
+│   │   └── snprintf.c
+│   └── scripts
+│       ├── buildbootable.sh
+│       ├── build.sh
+│       └── qemu.sh
+├── crt_inUserSpace.md
+├── global_constructors.md
+├── README.md
+├── tee.txt
+├── TO_DO.md
+└── tree.txt
+
+17 directories, 41 files

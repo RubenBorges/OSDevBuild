@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "name": "BoopyKernel-i686",
+            "includePath": [
+                "${workspaceFolder}/BoopyKernel/include"
+            ],
+            "compilerPath": "/home/boopy/dev/OSDev/cross/bin/i686-elf-gcc",
+            "cStandard": "gnu99",
+            "intelliSenseMode": "linux-gcc-x86"
+        }
+    ],
+    "version": 4
+}
